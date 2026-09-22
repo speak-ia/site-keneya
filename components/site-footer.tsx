@@ -46,6 +46,12 @@ export function SiteFooter() {
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-kks-ocre" />
+                <a href={`tel:${site.contact.phone2.replace(/\s/g, "")}`} className="hover:text-white">
+                  {site.contact.phone2}
+                </a>
+              </li>
+              <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-kks-ocre" />
                 <a href={`mailto:${site.contact.email}`} className="hover:text-white">
                   {site.contact.email}

@@ -99,34 +99,16 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Visuel : carte santé numérique stylisée */}
-          <div className="relative hidden lg:block" aria-hidden="true">
-            <div className="relative mx-auto aspect-square max-w-md">
-              <div className="absolute inset-8 rounded-full border border-white/15" />
-              <div className="absolute inset-16 rounded-full border border-white/10" />
-              <div className="absolute inset-24 rounded-full border border-white/5" />
-              <div className="absolute top-1/2 left-1/2 flex h-28 w-28 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-3xl bg-white shadow-2xl">
-                <span className="relative font-heading text-3xl font-extrabold text-kks-green">
-                  KS
-                  <span className="absolute -top-3 -right-5 flex h-7 w-7 items-center justify-center rounded-full bg-kks-ocre text-sm font-bold text-white">
-                    +
-                  </span>
-                </span>
-              </div>
-              {[
-                { label: "Hôpitaux", pos: "top-6 left-1/2 -translate-x-1/2" },
-                { label: "Pharmacies", pos: "top-1/2 right-0 -translate-y-1/2" },
-                { label: "Patients", pos: "bottom-6 left-1/2 -translate-x-1/2" },
-                { label: "Données", pos: "top-1/2 left-0 -translate-y-1/2" },
-              ].map((node) => (
-                <div
-                  key={node.label}
-                  className={`absolute ${node.pos} rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold text-white backdrop-blur`}
-                >
-                  {node.label}
-                </div>
-              ))}
-            </div>
+          {/* Visuel : image d'accueil */}
+          <div className="relative hidden aspect-square max-w-md lg:block" aria-hidden="true">
+            <Image
+              src="/homesection.jpeg"
+              alt="Professionnel de santé KKS"
+              fill
+              className="rounded-2xl object-cover shadow-2xl"
+              sizes="(max-width: 1024px) 0vw, 50vw"
+              priority
+            />
           </div>
         </div>
       </section>

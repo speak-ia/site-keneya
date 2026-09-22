@@ -23,6 +23,12 @@ const coordonnees = [
     href: `tel:${site.contact.phone.replace(/\s/g, "")}`,
   },
   {
+    icon: Phone,
+    label: "Téléphone",
+    value: site.contact.phone2,
+    href: `tel:${site.contact.phone2.replace(/\s/g, "")}`,
+  },
+  {
     icon: MessageCircle,
     label: "WhatsApp",
     value: "Discuter directement",
@@ -74,7 +80,7 @@ export default async function ContactPage({
                   "flex items-center gap-4 rounded-2xl border border-gray-100 bg-white p-5 shadow-sm";
                 return item.href ? (
                   <a
-                    key={item.label}
+                    key={item.value}
                     href={item.href}
                     target={item.href.startsWith("http") ? "_blank" : undefined}
                     rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
@@ -83,7 +89,7 @@ export default async function ContactPage({
                     {content}
                   </a>
                 ) : (
-                  <div key={item.label} className={className}>
+                  <div key={item.value} className={className}>
                     {content}
                   </div>
                 );

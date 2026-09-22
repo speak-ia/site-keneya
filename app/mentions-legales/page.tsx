@@ -23,7 +23,7 @@ export default function MentionsLegalesPage() {
               {site.name} ({site.shortName}) — {site.slogan}.<br />
               {site.sector}.<br />
               Siège : {site.contact.address}.<br />
-              Téléphone : {site.contact.phone}.<br />
+              Téléphone : {site.contact.phone} / {site.contact.phone2}.<br />
               Email : {site.contact.email}.
             </p>
           </div>

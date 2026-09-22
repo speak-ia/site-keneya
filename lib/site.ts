@@ -16,10 +16,11 @@ export const site = {
 
   // ⚠️ Coordonnées à compléter avec les informations officielles avant production
   contact: {
-    address: "Bamako, Mali", // TODO: adresse complète
-    phone: "+223 00 00 00 00", // TODO: téléphone officiel
+    address: "Bamako, Mali",
+    phone: "+223 76 60 09 49",
+    phone2: "+223 79 15 80 47",
     email: "contact@keneyakounafoni.ml", // TODO: email officiel
-    whatsapp: "22300000000", // TODO: numéro WhatsApp officiel (format international sans « + ») — cf. cahier §16
+    whatsapp: "22376600949",
     mapsQuery: "Bamako, Mali",
   },
 
