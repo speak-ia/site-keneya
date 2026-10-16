@@ -75,32 +75,34 @@ export default function AProposPage() {
               />
               <div className="mt-6 space-y-4 leading-relaxed text-kks-gray/80">
                 <p>
-                  KENEYA KOUNAFONI SO — « la maison de l'information médicale » — est une entreprise
+                  KENEYA KOUNAFONI SO — « la maison de l&apos;information médicale » — est une entreprise
                   malienne spécialisée en informatique médicale et en santé numérique.
                 </p>
                 <p>
                   Nous concevons et déployons des solutions digitales qui améliorent la gestion, la
-                  circulation et l'accès à l'information médicale, pour les établissements de santé,
+                  circulation et l&apos;accès à l&apos;information médicale, pour les établissements de santé,
                   les professionnels, les institutions et les populations.
                 </p>
                 <p>
-                  Notre identité associe l'exigence d'une health-tech moderne et l'ancrage culturel
-                  malien et africain, avec l'ambition d'une crédibilité internationale.
+                  Notre identité associe l&apos;exigence d&apos;une health-tech moderne et l&apos;ancrage culturel
+                  malien et africain, avec l&apos;ambition d&apos;une crédibilité internationale.
                 </p>
               </div>
             </div>
             <Card className="bg-circuit-light !bg-kks-green-light/50">
               <h3 className="font-heading text-xl font-bold">Notre vision</h3>
               <p className="mt-3 leading-relaxed text-kks-gray/80">
-                Faire de la transformation numérique un levier concret d'amélioration des systèmes
-                de santé au Mali et en Afrique : une santé plus connectée, plus accessible et plus
-                efficace pour tous.
+                Devenir un acteur africain de référence en matière d’innovation technologique en
+                santé, en contribuant à bâtir des systèmes de santé plus intelligents, plus
+                performants, plus inclusifs et centrés sur les besoins des populations.
               </p>
               <h3 className="mt-8 font-heading text-xl font-bold">Notre mission</h3>
               <p className="mt-3 leading-relaxed text-kks-gray/80">
-                Mettre la technologie et l'information médicale au service des acteurs de santé :
-                outiller les professionnels, éclairer les décideurs et rapprocher les services de
-                santé des populations.
+                Concevoir, développer et déployer des solutions technologiques innovantes,
+                accessibles et durables pour améliorer la qualité, l’accessibilité et l’équité des
+                services de santé au Mali, en mettant un accent particulier sur la santé
+                communautaire, la transformation numérique, l’intelligence artificielle et le
+                renforcement des capacités des acteurs du système de santé.
               </p>
             </Card>
           </div>

@@ -102,8 +102,8 @@ export default function HomePage() {
           {/* Visuel : image d'accueil */}
           <div className="relative hidden aspect-square max-w-md lg:block" aria-hidden="true">
             <Image
-              src="/homesection.jpeg"
-              alt="Professionnel de santé KKS"
+              src="/hero.jpeg"
+              alt="Professionnelle de santé présentant l'identité de Keneya Kounafoni So"
               fill
               className="rounded-2xl object-cover shadow-2xl"
               sizes="(max-width: 1024px) 0vw, 50vw"
@@ -156,6 +156,38 @@ export default function HomePage() {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============ MISSION ET VISION ============ */}
+      <section className="bg-circuit bg-kks-green-dark py-20 lg:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            centered
+            light
+            eyebrow="Notre engagement"
+            title="Notre mission, notre vision"
+          />
+          <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <h3 className="font-heading text-2xl font-bold text-kks-ocre-light">Notre mission</h3>
+              <p className="mt-4 leading-relaxed text-white/85">
+                Concevoir, développer et déployer des solutions technologiques innovantes,
+                accessibles et durables pour améliorer la qualité, l’accessibilité et l’équité des
+                services de santé au Mali, en mettant un accent particulier sur la santé
+                communautaire, la transformation numérique, l’intelligence artificielle et le
+                renforcement des capacités des acteurs du système de santé.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-heading text-2xl font-bold text-kks-ocre-light">Notre vision</h3>
+              <p className="mt-4 leading-relaxed text-white/85">
+                Devenir un acteur africain de référence en matière d’innovation technologique en
+                santé, en contribuant à bâtir des systèmes de santé plus intelligents, plus
+                performants, plus inclusifs et centrés sur les besoins des populations.
+              </p>
             </div>
           </div>
         </div>
