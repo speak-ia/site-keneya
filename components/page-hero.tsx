@@ -13,7 +13,7 @@ export function PageHero({
 }) {
   return (
     <section className="bg-circuit bg-gradient-to-br from-kks-green-deep via-kks-green-dark to-kks-green">
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <nav aria-label="Fil d'Ariane" className="flex items-center gap-1.5 text-sm text-white/70">
           {breadcrumbs.map((crumb, index) => (
             <span key={crumb.label} className="flex items-center gap-1.5">

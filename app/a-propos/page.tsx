@@ -15,6 +15,7 @@ import { PageHero } from "@/components/page-hero";
 import { SectionHeading } from "@/components/section-heading";
 import { CtaBand } from "@/components/cta-band";
 import { Card } from "@/components/card";
+import { TeamSection } from "@/components/team-section";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -65,7 +66,7 @@ export default function AProposPage() {
       />
 
       {/* Qui sommes-nous */}
-      <section className="py-20 lg:py-24">
+      <section className="pt-10 pb-20 lg:pt-12 lg:pb-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-start gap-12 lg:grid-cols-2">
             <div>
@@ -152,6 +153,8 @@ export default function AProposPage() {
           </div>
         </div>
       </section>
+
+      <TeamSection />
 
       <CtaBand />
     </>
